@@ -6,4 +6,6 @@ When hovering over the bar with the mouse cursor a tool tip is displayed showing
 
 ![Alt attribute text Here](https://github.com/snaunton/iigenmon/wiki/images/Screenshot.png)
 
+[Download](https://github.com/snaunton/iigenmon).
+
 See the [README](https://raw.githubusercontent.com/snaunton/iigenmon/master/README) for installation instructions.
