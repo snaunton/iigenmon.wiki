@@ -1,3 +1,3 @@
 Welcome to the iigenmon wiki!
 
-![Alt attribute text Here](images/Screenshot.png)
+![Alt attribute text Here](/snaunton/iigenmon.wiki/images/Screenshot.png)
